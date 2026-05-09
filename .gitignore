@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.env
+*.db
+*.sqlite3
+staticfiles/
+media/
+
+# Node
+node_modules/
+.svelte-kit/
+frontend/build/
+*.log
+package-lock.json
+
+# Docker
+.docker/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets
+*.pem
+*.key
+secrets/
+.env.production
+
+# OS
+.DS_Store
+Thumbs.db
